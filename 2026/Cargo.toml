@@ -1,0 +1,20 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+
+# ── dependencies ────────────────────────────────────────────────────
+# Intentionally EMPTY: the standard library covers a surprising amount,
+# and zero deps means instant compiles while you learn the basics.
+# When a puzzle genuinely needs more, add a crate below, e.g.:
+#
+#   itertools = "0.14"   # iterator combinators (chunks, windows, ...)
+#   regex     = "1"      # when parsing gets gnarly
+[dependencies]
+
+# Debug builds (the default `cargo run` / `cargo test`) normally run
+# unoptimized — fine for most puzzles, too slow for brute force.
+# opt-level = 1 gives a cheap speedup while keeping fast compiles.
+# For max speed on a heavy day: cargo run --release -- 12 1
+[profile.dev]
+opt-level = 1

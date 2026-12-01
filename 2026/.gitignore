@@ -1,0 +1,10 @@
+/target
+
+# Advent of Code — puzzle inputs are unique to each user; don't redistribute
+inputs/**/input.txt
+
+# Keep example inputs for reference
+!inputs/**/example.txt
+
+# local tooling
+.pi-loop.json.lock
