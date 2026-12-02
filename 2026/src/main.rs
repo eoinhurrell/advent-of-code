@@ -11,6 +11,7 @@
 // One line per day, pointing at src/dayNN.rs. scripts/new_day.sh adds
 // these for you (and the match arms below).
 mod day01;
+mod day02;
 // ADD_NEW_DAY_MOD
 
 use std::env;
@@ -49,6 +50,8 @@ fn main() {
     // The (day, part) => ... arms here are added by scripts/new_day.sh.
     match (day, part) {
         // ADD_NEW_DAY_ARMS
+        (2, 1) => run("day 2 · part 1", day02::part1, &load_input(2)),
+        (2, 2) => run("day 2 · part 2", day02::part2, &load_input(2)),
         (1, 1) => run("day 1 · part 1", day01::part1, &load_input(1)),
         (1, 2) => run("day 1 · part 2", day01::part2, &load_input(1)),
         _ => die(format!(
