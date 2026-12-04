@@ -20,9 +20,7 @@ pub fn part1(input: &str) -> u64 {
     let input = input.trim();
     let ring = "roygbv";
 
-    let stops: Vec<char> = std::iter::once('r')
-        .chain(input.chars())
-        .collect();
+    let stops: Vec<char> = std::iter::once('r').chain(input.chars()).collect();
 
     let total: usize = stops
         .windows(2)
