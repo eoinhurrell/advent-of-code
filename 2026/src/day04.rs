@@ -15,17 +15,17 @@ fn width_valid(code: &[u8], width: usize) -> bool {
 
             if c != b'?' {
                 if colour == b'?' {
-                    colour = c;     
+                    colour = c;
                 } else if colour != c {
-                    return false;  
+                    return false;
                 }
             }
 
-            i += width; 
+            i += width;
         }
     }
 
-    true 
+    true
 }
 
 fn smallest_width(code: &[u8]) -> usize {
@@ -40,7 +40,9 @@ fn smallest_width(code: &[u8]) -> usize {
 pub fn part1(input: &str) -> u64 {
     let mut total: u64 = 0;
     for line in input.lines() {
-        if line.as_bytes().is_empty() {continue;}
+        if line.as_bytes().is_empty() {
+            continue;
+        }
         total += smallest_width(line.as_bytes()) as u64
     }
     total
