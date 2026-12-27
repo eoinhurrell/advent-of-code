@@ -16,6 +16,10 @@ mod day03;
 mod day04;
 mod day05;
 mod day06;
+mod day07;
+mod day08;
+mod day09;
+mod day10;
 // ADD_NEW_DAY_MOD
 
 use std::env;
@@ -54,6 +58,14 @@ fn main() {
     // The (day, part) => ... arms here are added by scripts/new_day.sh.
     match (day, part) {
         // ADD_NEW_DAY_ARMS
+        (10, 1) => run("day 10 · part 1", day10::part1, &load_input(10)),
+        (10, 2) => run("day 10 · part 2", day10::part2, &load_input(10)),
+        (9, 1) => run("day 9 · part 1", day09::part1, &load_input(9)),
+        (9, 2) => run("day 9 · part 2", day09::part2, &load_input(9)),
+        (8, 1) => run("day 8 · part 1", day08::part1, &load_input(8)),
+        (8, 2) => run("day 8 · part 2", day08::part2, &load_input(8)),
+        (7, 1) => run("day 7 · part 1", day07::part1, &load_input(7)),
+        (7, 2) => run("day 7 · part 2", day07::part2, &load_input(7)),
         (6, 1) => run("day 6 · part 1", day06::part1, &load_input(6)),
         (6, 2) => run("day 6 · part 2", day06::part2, &load_input(6)),
         (5, 1) => run("day 5 · part 1", day05::part1, &load_input(5)),
