@@ -1,3 +1,6 @@
 Pipfile
 Pipfile.lock
 /.env
+
+# pi loop runtime lock
+.pi-loop.json.lock
